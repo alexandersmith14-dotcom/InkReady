@@ -1,39 +1,4 @@
 {
-  "730264363": {
-    "class_pk": "730264363",
-    "hierarchy": "Minist\u00e9rio da Sa\u00fade/Ag\u00eancia Nacional de Vigil\u00e2ncia Sanit\u00e1ria/3\u00aa Diretoria/Ger\u00eancia-Geral de Tecnologia de Produtos para Sa\u00fade",
-    "pub_date": "08/09/2026",
-    "title": "RESOLU\u00c7\u00c3O-RE n\u00ba 3.453, DE 3 DE SETEMBRO DE 2026",
-    "url": "https://www.in.gov.br/web/dou/-/resolucao-re-n-3.453-de-3-de-setembro-de-2026-730264361"
-  },
-  "731876337": {
-    "class_pk": "731876337",
-    "hierarchy": "Minist\u00e9rio da Sa\u00fade/Ag\u00eancia Nacional de Vigil\u00e2ncia Sanit\u00e1ria/4\u00aa Diretoria/Ger\u00eancia-Geral de Inspe\u00e7\u00e3o e Fiscaliza\u00e7\u00e3o Sanit\u00e1ria/Coordena\u00e7\u00e3o de Autoriza\u00e7\u00e3o de Funcionamento de Empresas",
-    "pub_date": "15/09/2026",
-    "title": "RESOLU\u00c7\u00c3O-RE N\u00ba 3.621, DE 14 DE SETEMBRO DE 2026",
-    "url": "https://www.in.gov.br/web/dou/-/resolucao-re-n-3.621-de-14-de-setembro-de-2026-731876335"
-  },
-  "732937387": {
-    "class_pk": "732937387",
-    "hierarchy": "Minist\u00e9rio da Sa\u00fade/Ag\u00eancia Nacional de Vigil\u00e2ncia Sanit\u00e1ria/3\u00aa Diretoria/Ger\u00eancia-Geral de Tecnologia de Produtos para Sa\u00fade",
-    "pub_date": "21/09/2026",
-    "title": "RESOLU\u00c7\u00c3O-RE N\u00b0 3.655, DE 17 DE SETEMBRO DE 2026",
-    "url": "https://www.in.gov.br/web/dou/-/resolucao-re-n-3.655-de-17-de-setembro-de-2026-732937385"
-  },
-  "734811194": {
-    "class_pk": "734811194",
-    "hierarchy": "Minist\u00e9rio da Sa\u00fade/Ag\u00eancia Nacional de Vigil\u00e2ncia Sanit\u00e1ria/3\u00aa Diretoria/Ger\u00eancia-Geral de Tecnologia de Produtos para Sa\u00fade",
-    "pub_date": "28/09/2026",
-    "title": "RESOLU\u00c7\u00c3O-RE n\u00ba 3.768, DE 24 DE SETEMBRO DE 2026",
-    "url": "https://www.in.gov.br/web/dou/-/resolucao-re-n-3.768-de-24-de-setembro-de-2026-734811192"
-  },
-  "734848716": {
-    "class_pk": "734848716",
-    "hierarchy": "Minist\u00e9rio da Sa\u00fade/Ag\u00eancia Nacional de Vigil\u00e2ncia Sanit\u00e1ria/3\u00aa Diretoria/Ger\u00eancia-Geral de Tecnologia de Produtos para Sa\u00fade",
-    "pub_date": "28/09/2026",
-    "title": "RESOLU\u00c7\u00c3O-RE N\u00ba 3.765, DE 24 DE SETEMBRO DE 2026",
-    "url": "https://www.in.gov.br/web/dou/-/resolucao-re-n-3.765-de-24-de-setembro-de-2026-734848714"
-  },
   "736297300": {
     "class_pk": "736297300",
     "hierarchy": "Minist\u00e9rio da Sa\u00fade/Ag\u00eancia Nacional de Vigil\u00e2ncia Sanit\u00e1ria/3\u00aa Diretoria/Ger\u00eancia-Geral de Tecnologia de Produtos para Sa\u00fade",
@@ -103,5 +68,26 @@
     "pub_date": "09/11/2026",
     "title": "RESOLU\u00c7\u00c3O-RE N\u00ba 4.351, DE 5 DE NOVEMBRO DE 2026",
     "url": "https://www.in.gov.br/web/dou/-/resolucao-re-n-4.351-de-5-de-novembro-de-2026-742452987"
+  },
+  "749661935": {
+    "class_pk": "749661935",
+    "hierarchy": "Minist\u00e9rio da Sa\u00fade/Ag\u00eancia Nacional de Vigil\u00e2ncia Sanit\u00e1ria/3\u00aa Diretoria/Ger\u00eancia-Geral de Tecnologia de Produtos para Sa\u00fade",
+    "pub_date": "14/12/2026",
+    "title": "RESOLU\u00c7\u00c3O-RE n\u00ba 4.837, DE 10 DE DEZEMBRO DE 2026",
+    "url": "https://www.in.gov.br/web/dou/-/resolucao-re-n-4.837-de-10-de-dezembro-de-2026-749661933"
+  },
+  "750312288": {
+    "class_pk": "750312288",
+    "hierarchy": "Minist\u00e9rio da Sa\u00fade/Ag\u00eancia Nacional de Vigil\u00e2ncia Sanit\u00e1ria/3\u00aa Diretoria/Ger\u00eancia-Geral de Tecnologia de Produtos para Sa\u00fade",
+    "pub_date": "14/12/2026",
+    "title": "RESOLU\u00c7\u00c3O-RE n\u00ba 4.836, DE 10 DE DEZEMBRO DE 2026",
+    "url": "https://www.in.gov.br/web/dou/-/resolucao-re-n-4.836-de-10-de-dezembro-de-2026-750312286"
+  },
+  "751155129": {
+    "class_pk": "751155129",
+    "hierarchy": "Minist\u00e9rio da Sa\u00fade/Ag\u00eancia Nacional de Vigil\u00e2ncia Sanit\u00e1ria/3\u00aa Diretoria/Ger\u00eancia-Geral de Tecnologia de Produtos para Sa\u00fade",
+    "pub_date": "21/12/2026",
+    "title": "RESOLU\u00c7\u00c3O-RE n\u00ba 4.937, DE 17 DE DEZEMBRO DE 2026",
+    "url": "https://www.in.gov.br/web/dou/-/resolucao-re-n-4.937-de-17-de-dezembro-de-2026-751155127"
   }
 }
